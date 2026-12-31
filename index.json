@@ -1,0 +1,13 @@
+{
+ "apps": [
+  {
+   "id": "share",
+   "name": "おすそわけストア",
+   "desc": "相方さんのスマホに入れるストア。公開にチェックしたアプリだけが並ぶ。キーはいらない",
+   "package": "com.hiro.kurostore.share",
+   "version": "1.0.0",
+   "size": 6543312,
+   "apk": "https:\/\/github.com\/hiro6362-del\/kuro-share\/releases\/download\/share\/share-1.0.0.apk"
+  }
+ ]
+}

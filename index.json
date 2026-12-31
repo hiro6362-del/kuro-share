@@ -35,6 +35,15 @@
    "version": "1.0.74",
    "size": 10275337,
    "apk": "https:\/\/github.com\/hiro6362-del\/kuro-share\/releases\/download\/gpsmemo\/gpsmemo-1.0.74.apk"
+  },
+  {
+   "id": "timerailkuro",
+   "name": "タイムレール(クロ版)",
+   "desc": "旅の過密スケジュールを時間の線路で見る。クロが作り直した、今のメイン",
+   "package": "com.example.timerailkuro.dekake",
+   "version": "1.2.1",
+   "size": 9367931,
+   "apk": "https:\/\/github.com\/hiro6362-del\/kuro-share\/releases\/download\/timerailkuro\/timerailkuro-1.2.1.apk"
   }
  ]
 }

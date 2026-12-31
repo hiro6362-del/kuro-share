@@ -8,6 +8,15 @@
    "version": "1.0.0",
    "size": 6543312,
    "apk": "https:\/\/github.com\/hiro6362-del\/kuro-share\/releases\/download\/share\/share-1.0.0.apk"
+  },
+  {
+   "id": "noriori",
+   "name": "のりおりバス",
+   "desc": "近くのバス停から、降りたい場所へ行く都営バスを探す",
+   "package": "com.hiro.noriori",
+   "version": "1.0.1",
+   "size": 648577,
+   "apk": "https:\/\/github.com\/hiro6362-del\/kuro-share\/releases\/download\/noriori\/noriori-1.0.1.apk"
   }
  ]
 }

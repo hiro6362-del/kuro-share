@@ -17,6 +17,15 @@
    "version": "1.0.1",
    "size": 648577,
    "apk": "https:\/\/github.com\/hiro6362-del\/kuro-share\/releases\/download\/noriori\/noriori-1.0.1.apk"
+  },
+  {
+   "id": "imaic",
+   "name": "いまIC",
+   "desc": "メインの交通系ICと残高をホーム画面に出す（試作版）",
+   "package": "com.kuro.imaic",
+   "version": "0.1.12",
+   "size": 852357,
+   "apk": "https:\/\/github.com\/hiro6362-del\/kuro-share\/releases\/download\/imaic\/imaic-0.1.12.apk"
   }
  ]
 }

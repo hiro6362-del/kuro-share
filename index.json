@@ -26,6 +26,15 @@
    "version": "0.1.12",
    "size": 852357,
    "apk": "https:\/\/github.com\/hiro6362-del\/kuro-share\/releases\/download\/imaic\/imaic-0.1.12.apk"
+  },
+  {
+   "id": "gpsmemo",
+   "name": "GPSメモ",
+   "desc": "お店の近くに来たら買い物リストを知らせる",
+   "package": "com.hiro.gpsmemo",
+   "version": "1.0.74",
+   "size": 10275337,
+   "apk": "https:\/\/github.com\/hiro6362-del\/kuro-share\/releases\/download\/gpsmemo\/gpsmemo-1.0.74.apk"
   }
  ]
 }

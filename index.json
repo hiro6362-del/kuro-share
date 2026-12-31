@@ -53,6 +53,15 @@
    "version": "1.0.1",
    "size": 642513,
    "apk": "https:\/\/github.com\/hiro6362-del\/kuro-share\/releases\/download\/jakureibo\/jakureibo-1.0.1.apk"
+  },
+  {
+   "id": "sentaku",
+   "name": "洗濯アメダス",
+   "desc": "干した洗濯物が、留守中に雨に当たったか確かめる",
+   "package": "com.hiro.sentaku",
+   "version": "1.0.1",
+   "size": 632853,
+   "apk": "https:\/\/github.com\/hiro6362-del\/kuro-share\/releases\/download\/sentaku\/sentaku-1.0.1.apk"
   }
  ]
 }

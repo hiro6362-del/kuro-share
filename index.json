@@ -46,15 +46,6 @@
    "apk": "https:\/\/github.com\/hiro6362-del\/kuro-share\/releases\/download\/timerailkuro\/timerailkuro-1.3.3.apk"
   },
   {
-   "id": "jakureibo",
-   "name": "弱冷房車さがし",
-   "desc": "駅名から、弱冷房車が何号車かを調べる",
-   "package": "com.hiro.jakureibo",
-   "version": "1.0.1",
-   "size": 642513,
-   "apk": "https:\/\/github.com\/hiro6362-del\/kuro-share\/releases\/download\/jakureibo\/jakureibo-1.0.1.apk"
-  },
-  {
    "id": "sentaku",
    "name": "洗濯アメダス",
    "desc": "干した洗濯物が、留守中に雨に当たったか確かめる",
